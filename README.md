@@ -27,20 +27,20 @@
 
 ## Root
 
-GET / → "Get root route"
+- GET / → "Get root route"
 
 ## Користувачі (Pug)
 
-GET /users → Список користувачів
-GET /users/:userId → Деталі користувача
-POST /users → Додавання користувача (з middleware basicAuth та валідацією)
-PUT /users/:userId → Оновлення користувача
-DELETE /users/:userId → Видалення користувача
+- GET /users → Список користувачів
+- GET /users/:userId → Деталі користувача
+- POST /users → Додавання користувача (з middleware basicAuth та валідацією)
+- PUT /users/:userId → Оновлення користувача
+- DELETE /users/:userId → Видалення користувача
 
 ## Статті (EJS)
 
-GET /articles → Список статей
-GET /articles/:articleId → Деталі статті
-POST /articles → Додавання статті (з middleware checkArticlePermission та валідацією)
-PUT /articles/:articleId → Оновлення статті
-DELETE /articles/:articleId → Видалення статті
+- GET /articles → Список статей
+- GET /articles/:articleId → Деталі статті
+- POST /articles → Додавання статті (з middleware checkArticlePermission та валідацією)
+- PUT /articles/:articleId → Оновлення статті
+- DELETE /articles/:articleId → Видалення статті
